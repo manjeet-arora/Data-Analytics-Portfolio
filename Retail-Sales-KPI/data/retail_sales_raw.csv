@@ -1,0 +1,51 @@
+Date,Region,State,City,Product,Category,Customer,Units,Unit_Price,Revenue
+02-Apr-2026,West,Maharashtra,Mumbai,"Smart TV 55""",Television,Croma Mumbai,12,48900,586800
+04-Apr-2026,West,Maharashtra,Mumbai,Split AC 1.5T,Air Conditioner,Vijay Sales Andheri,8,42500,340000
+06-Apr-2026,West,Maharashtra,Pune,Refrigerator 350L,Refrigerator,Reliance Digital Pune,6,38900,233400
+09-Apr-2026,West,Gujarat,Ahmedabad,Washing Machine 7kg,Washing Machine,Sales India Ahd,9,28500,256500
+11-Apr-2026,West,Maharashtra,Mumbai,Microwave 28L,Kitchen,Croma Bandra,15,18750,281250
+13-Apr-2026,West,Maharashtra,Pune,"Smart TV 43""",Television,Reliance Digital,11,32000,352000
+16-Apr-2026,West,Gujarat,Surat,Split AC 2T,Air Conditioner,Bhatia Electronics,7,56900,398300
+18-Apr-2026,West,Maharashtra,Mumbai,Refrigerator 500L,Refrigerator,Vijay Sales Worli,5,62400,312000
+21-Apr-2026,West,Maharashtra,Nashik,Dishwasher 13PL,Kitchen,Snehal Electronics,4,46900,187600
+23-Apr-2026,West,Gujarat,Ahmedabad,"Smart TV 65""",Television,Sales India Ahd,6,79500,477000
+25-Apr-2026,West,Maharashtra,Mumbai,Washing Machine 10kg,Washing Machine,Croma Powai,8,42000,336000
+28-Apr-2026,West,Goa,Panaji,Split AC 1T,Air Conditioner,Goa Electronics,5,35900,179500
+30-Apr-2026,West,Maharashtra,Pune,Microwave 23L,Kitchen,Reliance Digital,14,15500,217000
+03-May-2026,West,Maharashtra,Mumbai,Refrigerator 250L,Refrigerator,Croma Vashi,10,24900,249000
+06-May-2026,West,Gujarat,Vadodara,"Smart TV 50""",Television,Pulse Electronics,7,44500,311500
+03-Apr-2026,South,Karnataka,Bangalore,Split AC 1.5T,Air Conditioner,Sangeetha Mobiles,10,42500,425000
+07-Apr-2026,South,Tamil Nadu,Chennai,"Smart TV 55""",Television,Vasanth & Co Chennai,9,48900,440100
+10-Apr-2026,South,Telangana,Hyderabad,Refrigerator 350L,Refrigerator,Bajaj Electronics,8,38900,311200
+14-Apr-2026,South,Karnataka,Bangalore,Washing Machine 7kg,Washing Machine,Girias Bengaluru,12,28500,342000
+17-Apr-2026,South,Tamil Nadu,Coimbatore,"Smart TV 43""",Television,Saravana Stores,13,32000,416000
+20-Apr-2026,South,Telangana,Hyderabad,Split AC 2T,Air Conditioner,Bajaj Electronics,6,56900,341400
+22-Apr-2026,South,Karnataka,Mysore,Microwave 28L,Kitchen,Pai Electronics,11,18750,206250
+24-Apr-2026,South,Kerala,Kochi,Refrigerator 500L,Refrigerator,LuLu Electronics,5,62400,312000
+27-Apr-2026,South,Tamil Nadu,Chennai,Dishwasher 13PL,Kitchen,Vasanth & Co,4,46900,187600
+29-Apr-2026,South,Karnataka,Bangalore,"Smart TV 65""",Television,Croma Whitefield,7,79500,556500
+02-May-2026,South,Andhra Pradesh,Vizag,Washing Machine 10kg,Washing Machine,Bajaj Electronics,6,42000,252000
+05-May-2026,South,Telangana,Hyderabad,"Smart TV 50""",Television,Reliance Digital,8,44500,356000
+05-Apr-2026,North,Delhi,Delhi,"Smart TV 55""",Television,Vijay Sales Karol Bagh,9,48900,440100
+08-Apr-2026,North,Haryana,Gurgaon,Split AC 1.5T,Air Conditioner,Croma Cyber Hub,11,42500,467500
+12-Apr-2026,North,Uttar Pradesh,Noida,Refrigerator 350L,Refrigerator,Reliance Digital Noida,7,38900,272300
+15-Apr-2026,North,Delhi,Delhi,Washing Machine 7kg,Washing Machine,Vijay Sales Lajpat,10,28500,285000
+19-Apr-2026,North,Punjab,Chandigarh,Microwave 28L,Kitchen,Pal Electronics,12,18750,225000
+22-Apr-2026,North,Delhi,Delhi,"Smart TV 65""",Television,Croma Saket,5,79500,397500
+26-Apr-2026,North,Haryana,Faridabad,Split AC 2T,Air Conditioner,Croma Crown Plaza,6,56900,341400
+29-Apr-2026,North,Uttar Pradesh,Lucknow,Refrigerator 500L,Refrigerator,Sahu Electronics,4,62400,249600
+01-May-2026,North,Rajasthan,Jaipur,"Smart TV 43""",Television,JaipurMart,8,32000,256000
+04-May-2026,North,Delhi,Delhi,Dishwasher 13PL,Kitchen,Vijay Sales Vikaspuri,3,46900,140700
+06-Apr-2026,East,West Bengal,Kolkata,"Smart TV 55""",Television,Khosla Electronics,7,48900,342300
+13-Apr-2026,East,West Bengal,Kolkata,Refrigerator 350L,Refrigerator,Great Eastern Trading,6,38900,233400
+18-Apr-2026,East,Odisha,Bhubaneswar,Washing Machine 7kg,Washing Machine,Reliance Digital BBSR,5,28500,142500
+24-Apr-2026,East,West Bengal,Kolkata,Split AC 1.5T,Air Conditioner,Khosla Electronics,8,42500,340000
+30-Apr-2026,East,Bihar,Patna,Microwave 23L,Kitchen,Patna Electromart,10,15500,155000
+05-May-2026,East,West Bengal,Kolkata,"Smart TV 43""",Television,Great Eastern,6,32000,192000
+11-Apr-2026,Central,Madhya Pradesh,Indore,"Smart TV 50""",Television,Yashika Electronics,5,44500,222500
+20-Apr-2026,Central,Madhya Pradesh,Bhopal,Refrigerator 250L,Refrigerator,Bhopal Stores,6,24900,149400
+27-Apr-2026,Central,Chhattisgarh,Raipur,Split AC 1T,Air Conditioner,Raipur Sales,4,35900,143600
+03-May-2026,Central,Madhya Pradesh,Indore,Washing Machine 7kg,Washing Machine,Yashika Electronics,5,28500,142500
+17-Apr-2026,NE,Assam,Guwahati,"Smart TV 43""",Television,Khoyna Electronics,4,32000,128000
+28-Apr-2026,NE,Assam,Guwahati,Refrigerator 350L,Refrigerator,Guwahati Smart Store,3,38900,116700
+04-May-2026,NE,Manipur,Imphal,Microwave 23L,Kitchen,Imphal Mart,5,15500,77500
