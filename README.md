@@ -1,102 +1,50 @@
-#Retail Sales KPI Dashboard | Excel
+# Data Analytics Portfolio
 
-## 📌 Project Overview
+## Turning Data into Business Insights
 
-Developed an interactive and formula-driven Retail Sales KPI Dashboard using Microsoft Excel to analyze sales performance for VoltKart, a fictional Indian consumer electronics retail business.
+This portfolio brings together a collection of data analytics projects built around practical business scenarios and analytical challenges.
 
-The project focuses on transforming raw transaction data into meaningful business insights through KPI tracking, regional performance analysis, product-level analysis, and monthly revenue trends.
+The projects explore different aspects of business operations, including sales performance, customer behaviour, employee attrition, marketing effectiveness, revenue trends, and customer segmentation.
 
-The dashboard provides a consolidated view of business performance and supports data-driven decision-making.
+Each project focuses on understanding a business problem, working with relevant datasets, applying analytical techniques, and deriving meaningful insights that can support business decisions.
 
-**Dataset:** 50 invoices across 6 sales regions  
-**Time Period:** FY 2026–27  
-**Tool:** Microsoft Excel
+## Areas of Analysis
 
----
+- **Sales & Revenue Analytics** — Retail sales performance, regional performance, revenue trends, and KPI analysis.
+- **Customer Analytics** — Customer segmentation, purchasing patterns, and subscription behaviour.
+- **Business Operations** — E-commerce order analysis and operational performance.
+- **HR Analytics** — Employee attrition and workforce-related analysis.
+- **Marketing Analytics** — Campaign performance and marketing funnel analysis.
+- **Exploratory Data Analysis** — Data cleaning, exploration, pattern identification, and insight generation.
 
-## 🎯 Business Objectives
+## Project Collection
 
-The main objective was to build a single-page dashboard that answers the following business questions:
+This portfolio includes projects covering the following business scenarios:
 
-1. What is the overall revenue, order count, Average Order Value (AOV), and YoY growth?
-2. Which sales regions generate the highest and lowest revenue?
-3. Which are the top 5 revenue-generating products?
-4. How does revenue vary across different regions and product categories?
-5. What does the monthly revenue trend indicate?
+1. Retail Sales KPI Dashboard
+2. HR Attrition Analysis
+3. E-commerce Orders Analysis
+4. Subscription Churn Analysis
+5. Regional Sales Analysis
+6. Marketing Funnel Analysis
+7. Sales Data Cleaning & Exploratory Data Analysis
+8. Customer Segmentation Analysis
 
----
+## Analytical Approach
 
-## 🛠️ Tools & Techniques Used
+The projects follow a business-oriented analytical approach:
 
-- Microsoft Excel
-- SUMIFS
-- COUNTIFS
-- SUM
-- COUNTA
-- IFERROR
-- INDEX-MATCH
-- SUMPRODUCT
-- COUNTIF
-- Conditional Formatting
-- KPI Dashboard Design
-- Data Analysis & Visualization
+1. Understanding the business scenario and identifying the problem.
+2. Exploring the dataset and understanding its structure.
+3. Cleaning and preparing data for analysis.
+4. Applying appropriate analytical methods and techniques.
+5. Identifying trends, patterns, and performance indicators.
+6. Interpreting findings and deriving actionable business insights.
 
----
+## Objective
 
-## 📊 Key Performance Indicators
-
-The dashboard tracks important business metrics:
-
-- Total Revenue
-- Total Orders
-- Total Units Sold
-- Average Order Value (AOV)
-- Year-over-Year (YoY) Growth
-- Regional Revenue
-- Regional Revenue Contribution
-- Top 5 Products by Revenue
-- Monthly Revenue Trend
+The objective of this portfolio is to demonstrate the practical application of data analytics across different business domains, highlighting the process of transforming raw data into structured information and meaningful business insights.
 
 ---
 
-## 🔍 Key Business Insights
-
-Based on the provided dataset and project analysis:
-
-1. **Total Revenue:** Generated revenue of ₹1,43,24,400 (₹1.43 Crore).
-2. **Regional Performance:** West emerged as the highest revenue-generating region, contributing approximately 32.9% of total revenue.
-3. **Revenue Concentration:** The top 3 regions contributed approximately 83.3% of total revenue.
-4. **Product Performance:** Smart TV 55" was the highest revenue-generating product, contributing ₹18,09,300.
-5. **Average Order Value:** South recorded a higher AOV (₹3,45,504) than West (₹3,14,523).
-6. **Regional Opportunity:** North-East and Central regions showed opportunities for improving sales coverage.
-
-**Note:** The dataset covers approximately five weeks of sales transactions. Therefore, the absence of subsequent monthly data should not be interpreted as a decline in sales.
-
----
-
-## 📁 Dashboard Components
-
-The project includes the following analytical sections:
-
-- **KPI Dashboard:** Overall business performance overview.
-- **Regional Breakdown:** Revenue, order count, AOV, and regional contribution.
-- **Product Analysis:** Top 5 products based on revenue.
-- **Monthly Trend:** Revenue analysis using date-based SUMIFS formulas.
-- **Region × Category Analysis:** Revenue distribution across regions and product categories.
-
----
-
-## 💡 What I Learned
-
-Through this project, I strengthened my understanding of:
-
-- Working with structured sales transaction data.
-- Applying Excel formulas to calculate business KPIs.
-- Performing regional and product-level analysis.
-- Building dynamic, formula-driven dashboards.
-- Identifying revenue concentration and business opportunities.
-- Translating analytical findings into actionable business insights.
-
----
-
-
+**Portfolio | Data Analytics | Business Intelligence | Data-Driven Decision Making**
