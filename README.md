@@ -1,4 +1,4 @@
-# Project 01 – Retail Sales KPI Dashboard | Excel
+#Retail Sales KPI Dashboard | Excel
 
 ## 📌 Project Overview
 
